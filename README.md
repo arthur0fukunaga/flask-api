@@ -20,7 +20,7 @@ API REST desenvolvida com **Flask**, documentada com **Flasgger (Swagger)** e ut
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/seu-usuario/flask-api.git
+git clone https://github.com/arthur0fukunaga/flask-api.git
 cd flask-api
 ```
 
