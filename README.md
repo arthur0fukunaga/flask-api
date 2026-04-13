@@ -6,7 +6,7 @@ API REST desenvolvida com **Flask**, documentada com **Flasgger (Swagger)** e ut
 
 ## Tecnologias utilizadas
 
-* Python 3.x
+* Python 
 * Flask
 * Flasgger (Swagger)
 * Flask-SQLAlchemy
